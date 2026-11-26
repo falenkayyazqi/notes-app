@@ -1,0 +1,12 @@
+{
+  "name": "servernotes",
+  "version": "1.0.0",
+  "description": "Simple JSON server for notes",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch databasenotes.json --host 192.168.1.11 --port 8081"
+  },
+  "dependencies": {
+    "json-server": "^0.17.0"
+  }
+}
